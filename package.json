@@ -1,0 +1,23 @@
+{
+  "name": "template-technique",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Template site artisan technique — Chauffagiste, Climatisation, Couverture/Toiture",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint . --ext .vue,.ts,.js"
+  },
+  "devDependencies": {
+    "@nuxt/fonts": "^0.10.3",
+    "@nuxtjs/tailwindcss": "^6.12.0",
+    "nuxt": "^3.14.0",
+    "typescript": "^5.4.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.4.0"
+  }
+}
